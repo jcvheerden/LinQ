@@ -1,0 +1,14 @@
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\bin\Debug\net8.0\prjLinQ.exe
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\bin\Debug\net8.0\prjLinQ.deps.json
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\bin\Debug\net8.0\prjLinQ.runtimeconfig.json
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\bin\Debug\net8.0\prjLinQ.dll
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\bin\Debug\net8.0\prjLinQ.pdb
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.AssemblyInfoInputs.cache
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.AssemblyInfo.cs
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.csproj.CoreCompileInputs.cache
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.dll
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\refint\prjLinQ.dll
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.pdb
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\prjLinQ.genruntimeconfig.cache
+C:\Users\Jessica van Heerden\source\repos\prjLinQ\prjLinQ\obj\Debug\net8.0\ref\prjLinQ.dll
